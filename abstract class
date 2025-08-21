@@ -1,0 +1,82 @@
+abstract class Animals {
+    abstract void mammals();
+}
+class Lion extends Animals {
+    void mammals() {
+        System.out.println("King");
+    }
+}
+class Cow extends Animals {
+    void mammals() {
+        System.out.println("Milk");
+    }
+}
+public class Main {
+    public static void main(String[] args) {
+        Animals a1 = new Lion(); 
+        a1.mammals();            
+
+        Animals a2 = new Cow();
+        a2.mammals();           
+    }
+}
+
+class Addition{
+     int Add(int n1,int n2){
+         return n1+n2;
+     }
+     int Add(int n1,int n2,int n3){
+         return n1+n2+n3;
+     }
+}
+class Main{
+    public static void main(String args[]){
+        Addition add=new Addition();
+      System.out.println(add.Add(10,15));
+    }
+    
+}
+class Animal {
+    void move() {
+        System.out.println("Animal is moving.");
+    }
+
+    void eat() {
+        System.out.println("Animal is eating.");
+    }
+}
+class Dog extends Animal {
+    void bark() {
+        System.out.println("Dog is barking.");
+    }
+}
+public class Main {
+    public static void main(String[] args) {
+        Dog d = new Dog();
+        d.move();  
+        d.eat();   
+        d.bark();  
+    }
+}
+
+class Animal {
+        void move() { 
+            System.out.println(
+      "Animal is moving."); }
+    void eat() { System.out.println(
+      "Animal is eating."); }
+}
+
+class Dog extends Animal {
+    void bark() { System.out.println("Dog is barking."); }
+}
+
+public class Main {
+    public static void main(String[] args)
+    {
+        Dog d = new Dog();
+        d.move(); 
+        d.eat();
+        d.bark(); 
+    }
+}
